@@ -9,6 +9,3 @@ def fallback_questions(tech_stack: str) -> str:
 3. What are common challenges faced while working with {tech}?
 """
     return output
-
-def fallback_message():
-    return "I'm sorry, I didn't quite understand that. Could you rephrase?"

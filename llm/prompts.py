@@ -16,7 +16,6 @@ Rules:
 - 2 practical questions
 - 1 design or best-practice question
 - No explanations
-- No extra text
 
 Tech stack:
 {tech_stack}

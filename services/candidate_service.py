@@ -12,6 +12,3 @@ class CandidateService:
             "location": location,
             "tech_stack": tech_stack,
         }
-
-    def get(self):
-        return self.data
