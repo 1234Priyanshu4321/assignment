@@ -1,0 +1,1 @@
+TalentScout Hiring Assistant – see documentation instructions in assignment.

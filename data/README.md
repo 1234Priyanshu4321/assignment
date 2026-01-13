@@ -1,0 +1,1 @@
+This directory stores simulated candidate data only.
